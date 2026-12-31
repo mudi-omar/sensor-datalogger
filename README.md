@@ -2,6 +2,9 @@
 
 Python-projekt som simulerar temperatursensor-data, sparar till CSV och beräknar medelvärde, min, max och standardavvikelse.
 
+## Resultat
+2 enhetstester täcker CSV-sparning och statistik (medelvärde, min, max, standardavvikelse) – alla godkända.
+
 ## Kör
 ```bash
 python datalogger.py
